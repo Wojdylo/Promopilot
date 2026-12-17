@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo PromoPilot">
+  <rect width="64" height="64" rx="16" fill="#80CBEA"/>
+  <path d="M16 27v10a3 3 0 0 0 3 3h4l3 9h5l-3-9h3l14 7V17l-14 7H19a3 3 0 0 0-3 3z" fill="#197499"/>
+  <path d="M50 26a8 8 0 0 1 0 12" fill="none" stroke="#197499" stroke-width="3" stroke-linecap="round"/>
+</svg>
